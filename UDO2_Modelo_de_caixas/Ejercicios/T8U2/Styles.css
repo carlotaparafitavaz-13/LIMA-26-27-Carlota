@@ -1,16 +1,31 @@
 nav{
-    width: 200 px;
-  background-color: aliceblue;  
+    /*width: 200 px;*/
+  background-color: aliceblue; 
+  
+  height: 100vh;
+  width: 120px;
 }
 
 ul{
     list-style-type:none;
     padding-left: 0;
+
+    display: flex;
+    flex-direction: column;
 }
 
 li{
     border: 1 px solid black;
-    border-radius: 0.25 rem;
+    border-radius: 0.25 rem;    
+    width: 80 px;
+}
+
+li:nth-child(1){
+    flex-grow: 1;
+}
+
+li:nth-child(2){
+    flex-grow: 4;
 }
 
 a{
