@@ -1,0 +1,30 @@
+.cabecera{
+    background-color: #202c36;
+    text-align: center;
+    color: white;
+}
+
+.cabecera  h1{
+    margin-top: 0;
+}
+
+.cabecera  p{
+    margin-bottom: 0;
+}
+
+.rojo{
+    background-color: #a62d2d;
+    padding-top: 0.5rem;
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.P.texto{
+  
+}
+
+.P.imaxe{
+   float: left;
+}

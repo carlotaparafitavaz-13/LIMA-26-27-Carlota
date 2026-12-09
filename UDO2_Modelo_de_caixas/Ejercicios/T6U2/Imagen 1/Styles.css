@@ -1,1 +1,10 @@
+.top{
+    background-color:black ;
+    color: white;
+}
 
+div{
+    display: inline-block;
+    min-width: 0.5px;
+    min-height: 0.5px;
+}
