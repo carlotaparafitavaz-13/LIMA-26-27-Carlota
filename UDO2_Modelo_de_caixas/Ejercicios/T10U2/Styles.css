@@ -1,3 +1,7 @@
+*{
+    box-sizing: border-box;
+}
+
 .cabecera{
     background-color: #202c36;
     text-align: center;
